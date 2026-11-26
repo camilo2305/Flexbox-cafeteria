@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café La Plaza</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1 class="logo">Café La Plaza</h1>
+    <input class="buscador" type="search" placeholder="Buscar en el menú...">
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenido">
+
+    <aside class="barra-lateral">
+      <h2>Categorías</h2>
+      <ul class="categorias">
+        <li><a href="#" class="activa">Bebidas calientes</a></li>
+        <li><a href="#">Bebidas frías</a></li>
+        <li><a href="#">Panadería</a></li>
+        <li><a href="#">Postres</a></li>
+      </ul>
+    </aside>
+
+    <main class="productos" id="menu">
+      <h2>Nuestro menú</h2>
+
+      <section class="lista-productos">
+
+        <article class="tarjeta">
+          <img class="imagen" src="img/tinto.jpg" alt="Tinto">
+          <div class="info">
+            <h3>Tinto</h3>
+            <p class="descripcion">Café de origen, preparado en greca.</p>
+            <p class="precio">$ 2.500</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img class="imagen" src="img/capuchino.jpg" alt="Capuchino">
+          <div class="info">
+            <h3>Capuchino</h3>
+            <p class="descripcion">Espresso con leche espumada.</p>
+            <p class="precio">$ 6.500</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img class="imagen" src="img/pandebono.jpg" alt="Pandebono">
+          <div class="info">
+            <h3>Pandebono</h3>
+            <p class="descripcion">Recién horneado, receta tradicional.</p>
+            <p class="precio">$ 3.000</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta producto-dia">
+          <img class="imagen" src="img/granizado.jpg" alt="Granizado de café">
+          <div class="info">
+            <span class="etiqueta">Producto del día</span>
+            <h3>Granizado de café</h3>
+            <p class="descripcion">Café, hielo y leche condensada, ideal para la tarde.</p>
+            <p class="precio">$ 9.000</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img class="imagen" src="img/torta.jpg" alt="Torta de café">
+          <div class="info">
+            <h3>Torta de café</h3>
+            <p class="descripcion">Porción.</p>
+            <p class="precio">$ 7.500</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img class="imagen" src="img/brownie.jpg" alt="Brownie">
+          <div class="info">
+            <h3>Brownie</h3>
+            <p class="descripcion">Chocolate con nueces.</p>
+            <p class="precio">$ 5.500</p>
+            <button>Agregar</button>
+          </div>
+        </article>
+
+      </section>
+    </main>
+  </div>
+
+  <!-- 5. Pie de página -->
+  <footer class="pie" id="contacto">
+    <section>
+      <h3>Horario de atención</h3>
+      <p>Lunes a sábado</p>
+      <p>7:00 a. m. a 7:00 p. m.</p>
+    </section>
+    <section>
+      <h3>Dirección</h3>
+      <p>Calle 21 # 14-35</p>
+      <p>Armenia, Quindío</p>
+    </section>
+    <section>
+      <h3>Redes sociales</h3>
+      <p>Instagram · Facebook · WhatsApp</p>
+    </section>
+  </footer>
+
+</body>
+</html>
